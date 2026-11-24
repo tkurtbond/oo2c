@@ -1,3 +1,5 @@
+2026-11-17: gemini://bbs.geminispace.org/s/pascal/51549
+
 # Announcing oo2c 2.2.4: a revived fork of the Optimizing Oberon-2 Compiler
 
 This software was developed with the aid of AI.

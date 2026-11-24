@@ -1,3 +1,5 @@
+2026-11-17: gemini://consp.org/blog/2026/2026-11-17-announcing-oo2c-2.2.4-a-revived-fork-of-the-optimizing-oberon-2-compiler.gmi
+
 # Announcing oo2c 2.2.4: a revived fork of the Optimizing Oberon-2 Compiler
 
 This software was developed with the aid of AI.

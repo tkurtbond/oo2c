@@ -1,3 +1,5 @@
+2026-11-17: https://tkurtbond.github.io/posts/2026/11/17/announcing-oo2c-224-a-revived-fork-of-the-optimizing-oberon-2-compiler/
+
 ==========================================================================
 Announcing oo2c 2.2.4: a revived fork of the Optimizing Oberon-2 Compiler
 ==========================================================================
